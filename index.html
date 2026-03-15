@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Patient Innovation Lab</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" onclick="showPage('home')">Patient <span>Innovation</span> Lab</a>
+  <ul class="nav-links">
+    <li><a onclick="showPage('pitch')" data-page="pitch">Submit a Pitch</a></li>
+    <li><a onclick="showPage('repo')" data-page="repo">Project Repository</a></li>
+    <li><a onclick="showPage('ai-tool')" data-page="ai-tool">Community Engagement Strategies</a></li>
+    <li><a onclick="showPage('accelerator')" data-page="accelerator">Accelerator</a></li>
+    <li><a onclick="showPage('qpcor')" data-page="qpcor">Measure</a></li>
+    <li><a class="nav-special" href="https://partnership-academy.org" target="_blank" data-page="training">Training Resources</a></li>
+  </ul>
+</nav>
+
+<!-- ══════════ HOME ══════════ -->
+<div id="page-home" class="page active">
+  <div style="background:var(--navy);">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-tag">Dartmouth · Geisel · Thayer · Tuck</div>
+        <h1 class="hero-h1">Where patients<br>shape <em>the research</em></h1>
+        <p class="hero-sub">The Patient Innovation Lab is a centralized hub for patient-partnered innovation — a two-way street where community members, researchers, and clinicians co-create the healthcare solutions that matter most.</p>
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="showPage('pitch')">Submit your idea</button>
+          <button class="btn-ghost" onclick="showPage('repo')">Explore projects</button>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-stat-grid">
+          <div class="stat-block">
+            <div class="stat-num">1,<em>500</em></div>
+            <div class="stat-label">Community partners in our network</div>
+          </div>
+          <div class="stat-block">
+            <div class="stat-num"><em>12</em>+</div>
+            <div class="stat-label">Engagement studies synthesized</div>
+          </div>
+          <div class="stat-block">
+            <div class="stat-num"><em>3</em></div>
+            <div class="stat-label">Dartmouth schools collaborating</div>
+          </div>
+          <div class="stat-block">
+            <div class="stat-num">100<em>%</em></div>
+            <div class="stat-label">Patient-centered by design</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hub-section">
+    <div class="container">
+      <p class="section-label" style="text-align:center;">What we offer</p>
+      <h2 class="hub-heading">Everything you need to partner<br>in research that matters</h2>
+      <p class="hub-sub">Patient Innovation Lab brings together tools, people, and resources so that the research process is a community effort — not a one-way street.</p>
+      <div class="hub-grid">
+        <a class="hub-card" onclick="showPage('pitch')">
+          <div class="hub-icon"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <h3>Patient Pitch Program</h3>
+          <p>Have an idea, problem, or question? Share it with our team and get matched with the right researcher or resource.</p>
+          <div class="hub-arrow">Submit a pitch →</div>
+        </a>
+        <a class="hub-card" onclick="showPage('repo')">
+          <div class="hub-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <h3>Project Repository</h3>
+          <p>Browse patient-led and scientist-led research projects where you can join as a partner — not just a participant.</p>
+          <div class="hub-arrow">Find a project →</div>
+        </a>
+        <a class="hub-card" onclick="showPage('ai-tool')">
+          <div class="hub-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 12h6M9 15h4"/></svg></div>
+          <h3>Community Engagement Strategy Tool</h3>
+          <p>AI-supported tool that recommends evidence-based engagement approaches tailored to your population and context.</p>
+          <div class="hub-arrow">Try the tool →</div>
+        </a>
+        <a class="hub-card" href="https://partnership-academy.org" target="_blank">
+          <div class="hub-icon"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+          <h3>Training Resources</h3>
+          <p>Access the Partnership Academy and learn how to do community-engaged research well — from both sides of the table.</p>
+          <div class="hub-arrow">Explore resources →</div>
+        </a>
+        <a class="hub-card" onclick="showPage('accelerator')">
+          <div class="hub-icon"><svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+          <h3>Innovation Accelerator</h3>
+          <p>A structured program to take patient-generated ideas from pitch to prototype — with support from industry and academia.</p>
+          <div class="hub-arrow">Learn more →</div>
+        </a>
+        <a class="hub-card" onclick="showPage('qpcor')">
+          <div class="hub-icon"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+          <h3>QPCOR Measure</h3>
+          <p>Our validated tool for tracking whether patient partnerships are working — and where they can improve.</p>
+          <div class="hub-arrow">View the measure →</div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo" style="color:var(--off-white);">Patient <span>Innovation</span> Lab</div>
+          <p>A collaborative hub for patient-partnered research, grounded in community expertise and driven by shared curiosity.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Programs</h4>
+          <ul>
+            <li><a onclick="showPage('pitch')">Patient Pitch Program</a></li>
+            <li><a onclick="showPage('repo')">Partner Repository</a></li>
+            <li><a onclick="showPage('accelerator')">Innovation Accelerator</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Tools & Resources</h4>
+          <ul>
+            <li><a onclick="showPage('ai-tool')">Community Engagement Strategy Tool</a></li>
+            <li><a onclick="showPage('training')">Training Resources</a></li>
+            <li><a href="https://partnership-academy.org" target="_blank">Partnership Academy</a></li>
+            <li><a href="https://qpcor.org" target="_blank">QPCOR Measure</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>About</h4>
+          <ul>
+            <li><a>Our team</a></li>
+            <li><a>Publications</a></li>
+            <li><a>News</a></li>
+            <li><a>Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Patient Innovation Lab · Dartmouth College</p>
+        <div class="footer-logos">
+          <!-- <span class="inst-badge">Geisel</span>
+          <span class="inst-badge">Thayer</span>
+          <span class="inst-badge">Tuck</span>
+          <span class="inst-badge">CFMed</span> -->
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- ══════════ PITCH ══════════ -->
+<div id="page-pitch" class="page">
+  <div class="page-hero">
+    <div class="container">
+      <p class="section-label">Patient Pitch Program</p>
+      <h1>Your problem is worth<br><em>a research partnership</em></h1>
+      <p>Share an idea, a gap you've noticed, or a question no one has answered. We'll help you find the right people, resources, or team to explore it together.</p>
+    </div>
+  </div>
+  <div class="page-body" style="background:var(--warm-white);">
+    <div class="container">
+      <div class="pitch-layout">
+        <div class="pitch-intro">
+          <h2>What can you pitch?</h2>
+          <p>You don't need a fully formed idea — a problem is enough. Whether you're a patient, caregiver, doula, clinician, or community member, if something in health or healthcare feels broken or unexplored, we want to hear from you.</p>
+          <div class="example-topics">
+            <h4>Example pitch topics</h4>
+            <span class="topic-pill">Postpartum mental health screening gaps</span>
+            <span class="topic-pill">Wearable accuracy for pregnant bodies</span>
+            <span class="topic-pill">Doula access in rural communities</span>
+            <span class="topic-pill">Language barriers in prenatal care</span>
+            <span class="topic-pill">Mental health app usability</span>
+            <span class="topic-pill">Care coordination after discharge</span>
+          </div>
+          <p style="font-size:14px;color:var(--text-muted);margin-bottom:28px;">Don't see your topic? That's exactly the kind of gap we're looking for.</p>
+          <h3 style="font-family:'Playfair Display',serif;font-size:20px;color:var(--navy);margin-bottom:18px;font-weight:600;">What happens after you submit?</h3>
+          <div class="flow-steps">
+            <div class="flow-step">
+              <div class="flow-dot">1</div>
+              <div class="flow-step-label">Submit</div>
+              <div class="flow-step-sub">Your pitch is reviewed by our team</div>
+            </div>
+            <div class="flow-connector"></div>
+            <div class="flow-step">
+              <div class="flow-dot">2</div>
+              <div class="flow-step-label">Get matched</div>
+              <div class="flow-step-sub">We connect you with relevant people or projects</div>
+            </div>
+            <div class="flow-connector"></div>
+            <div class="flow-step">
+              <div class="flow-dot">3</div>
+              <div class="flow-step-label">Connect</div>
+              <div class="flow-step-sub">One-on-one call, working group, or accelerator track</div>
+            </div>
+          </div>
+        </div>
+        <div class="pitch-form">
+          <h3>Submit your pitch</h3>
+          <p class="form-sub">Takes about 10 minutes. We'll follow up within two weeks.</p>
+          <div class="form-row">
+            <div class="form-group"><label>First name</label><input type="text" placeholder="First name"/></div>
+            <div class="form-group"><label>Last name</label><input type="text" placeholder="Last name"/></div>
+          </div>
+          <div class="form-group"><label>Affiliation (optional)</label><input type="text" placeholder="Hospital, clinic, community organization, etc."/></div>
+          <div class="form-group"><label>Other team members + affiliations</label><input type="text" placeholder="Names and organizations (if applicable)"/></div>
+          <div class="form-group"><label>Pitch / idea / problem title</label><input type="text" placeholder="Give your idea a short, descriptive name"/></div>
+          <div class="form-row">
+            <div class="form-group"><label>Email</label><input type="email" placeholder="email@example.com"/></div>
+            <div class="form-group"><label>Website (optional)</label><input type="url" placeholder="https://"/></div>
+          </div>
+          <div class="form-group"><label>What problem would you like to explore?</label><textarea placeholder="Describe the problem, gap, or question you're interested in. Plain language is great."></textarea></div>
+          <div class="form-group"><label>Any solutions to propose? (optional)</label><textarea placeholder="If you have ideas about what might help, share them here. If not, that's okay too."></textarea></div>
+          <div class="form-group">
+            <label>What are you hoping to get out of this?</label>
+            <select>
+              <option value="">Select an option...</option>
+              <option>Meet with an expert in this area</option>
+              <option>Work with a researcher</option>
+              <option>Find a team already working on this</option>
+              <option>Get feedback on my idea</option>
+              <option>Apply to the Innovation Accelerator</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Supporting materials (optional)</label>
+            <div class="upload-zone">
+              <p><span>Click to upload</span> or drag and drop</p>
+              <p style="font-size:12px;margin-top:4px;">PDF, DOCX, PPTX up to 10MB</p>
+            </div>
+          </div>
+          <button class="btn-submit">Submit your pitch →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ REPO ══════════ -->
+<div id="page-repo" class="page">
+  <div class="page-hero">
+    <div class="container">
+      <p class="section-label">Patient Partner Repository</p>
+      <h1>Find a research project<br>you can <em>help shape</em></h1>
+      <p>Browse active and upcoming studies where community members have a real role — not just a slot in a recruitment log.</p>
+    </div>
+  </div>
+  <div class="page-body" style="background:var(--warm-white);">
+    <div class="container">
+      <div class="repo-callout"><p>These are partnership roles, not participant slots. You'll have meaningful input on how research is designed and conducted.</p></div>
+      <div class="filter-bar">
+        <input class="filter-search" type="text" placeholder="Search projects…"/>
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">Patient-led</button>
+        <button class="filter-btn">Scientist-led</button>
+        <button class="filter-btn">Maternal health</button>
+        <button class="filter-btn">Mental health</button>
+        <button class="filter-btn">Technology</button>
+        <button class="filter-btn">Remote</button>
+      </div>
+      <div class="project-grid">
+        <div class="project-card"><div class="card-top"></div><div class="card-body"><div class="card-tags"><span class="tag patient">Patient-led</span><span class="tag topic">Maternal health</span><span class="tag location">Remote</span></div><h3>[Project title: e.g. Postpartum Wearable Data Study]</h3><p>[Short description of the project — what it's studying, why it matters, and what partners will do.]</p><div class="card-cta"><button class="btn-join">Join as a partner</button><span class="card-role">Role: Co-investigator</span></div></div></div>
+        <div class="project-card"><div class="card-top scientist"></div><div class="card-body"><div class="card-tags"><span class="tag scientist">Scientist-led</span><span class="tag topic">Mental health</span><span class="tag location">New Hampshire</span></div><h3>[Project title: e.g. AI Doula Support Platform Evaluation]</h3><p>[Short description of the project — what it's studying, why it matters, and what partners will do.]</p><div class="card-cta"><button class="btn-join">Join as a partner</button><span class="card-role">Role: Community advisor</span></div></div></div>
+        <div class="project-card"><div class="card-top"></div><div class="card-body"><div class="card-tags"><span class="tag patient">Patient-led</span><span class="tag topic">Technology</span><span class="tag location">Remote</span></div><h3>[Project title: e.g. Perinatal App Usability Review]</h3><p>[Short description of the project — what it's studying, why it matters, and what partners will do.]</p><div class="card-cta"><button class="btn-join">Join as a partner</button><span class="card-role">Role: UX research partner</span></div></div></div>
+        <div class="project-card"><div class="card-top scientist"></div><div class="card-body"><div class="card-tags"><span class="tag scientist">Scientist-led</span><span class="tag topic">Chronic illness</span><span class="tag location">Dartmouth</span></div><h3>[Project title: e.g. Engagement Measurement Validation Study]</h3><p>[Short description of the project — what it's studying, why it matters, and what partners will do.]</p><div class="card-cta"><button class="btn-join">Join as a partner</button><span class="card-role">Role: Advisory board member</span></div></div></div>
+        <div class="project-card"><div class="card-top"></div><div class="card-body"><div class="card-tags"><span class="tag patient">Patient-led</span><span class="tag topic">Rural health</span><span class="tag location">Northern NE</span></div><h3>[Project title: e.g. Rural Doula Access Mapping Project]</h3><p>[Short description of the project — what it's studying, why it matters, and what partners will do.]</p><div class="card-cta"><button class="btn-join">Join as a partner</button><span class="card-role">Role: Community informant</span></div></div></div>
+        <div class="project-card"><div class="card-top scientist"></div><div class="card-body"><div class="card-tags"><span class="tag scientist">Scientist-led</span><span class="tag topic">BIPOC communities</span><span class="tag location">Remote</span></div><h3>[Project title: e.g. Equity in Perinatal Care Study]</h3><p>[Short description of the project — what it's studying, why it matters, and what partners will do.]</p><div class="card-cta"><button class="btn-join">Join as a partner</button><span class="card-role">Role: Patient advisor</span></div></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ AI TOOL ══════════ -->
+<div id="page-ai-tool" class="page">
+  <div class="page-hero">
+    <div class="container">
+      <p class="section-label">Community Engagement Strategy Tool</p>
+      <h1>Find the engagement model<br>that <em>fits your community</em></h1>
+      <p>Grounded in a systematic review and meta-analysis of 12+ engagement studies, this tool recommends evidence-based strategies for your population and research context.</p>
+    </div>
+  </div>
+  <div class="page-body" style="background:var(--off-white);">
+    <div class="container">
+      <div class="tool-layout">
+        <div class="tool-explain">
+          <h2>How it works</h2>
+          <p>Tell us about the population you're working with and what you're trying to accomplish. Our AI synthesizes evidence from the literature to recommend the engagement model most likely to succeed.</p>
+          <div class="how-steps">
+            <div class="how-step"><div class="how-num">1</div><div class="how-text"><h4>Select your population and setting</h4><p>Choose the community type and research context from our pre-defined categories.</p></div></div>
+            <div class="how-step"><div class="how-num">2</div><div class="how-text"><h4>Choose your engagement priorities</h4><p>Tell us what matters most — trust-building, recruitment, cultural alignment, and more.</p></div></div>
+            <div class="how-step"><div class="how-num">3</div><div class="how-text"><h4>Get your recommendation</h4><p>Receive a tailored model with an evidence summary, rationale, and links to the source literature.</p></div></div>
+          </div>
+          <a href="#" class="evidence-link">View the full evidence matrix →</a>
+        </div>
+        <div class="tool-widget">
+          <span class="tool-badge">AI-Supported Evidence Synthesis</span>
+          <h3>Patient Engagement Decision Tool</h3>
+          <p class="widget-desc">Use this interactive tool to explore evidence-based engagement models tailored to your population, context, and partnership priorities.</p>
+          <div class="widget-field">
+            <label>Population</label>
+            <select><option value="">Select a population...</option><option>Older adults</option><option>Rural communities</option><option>BIPOC communities</option><option>Chronic illness</option><option>Low-literacy groups</option><option>Perinatal / postpartum</option></select>
+          </div>
+          <div class="widget-field">
+            <label>Setting</label>
+            <select><option value="">Select a setting...</option><option>Primary care</option><option>Community health centers</option><option>Research</option><option>Public health departments</option><option>Faith organizations</option></select>
+          </div>
+          <div class="widget-field">
+            <label>Engagement priorities</label>
+            <div class="priority-chips">
+              <span class="chip" onclick="this.classList.toggle('active')">Trust-building</span>
+              <span class="chip active" onclick="this.classList.toggle('active')">Recruitment / retention</span>
+              <span class="chip" onclick="this.classList.toggle('active')">Cultural alignment</span>
+              <span class="chip" onclick="this.classList.toggle('active')">Shared decision-making</span>
+              <span class="chip" onclick="this.classList.toggle('active')">Implementation readiness</span>
+              <span class="chip active" onclick="this.classList.toggle('active')">Sustainability</span>
+            </div>
+          </div>
+          <button class="btn-generate" onclick="document.getElementById('result-box').classList.add('show')">Generate recommendation →</button>
+          <div class="result-box" id="result-box">
+            <div class="result-label">Recommended model</div>
+            <h4>Collaboration</h4>
+            <ul>
+              <li>High trust outcome (+0.42 effect size)</li>
+              <li>Strong results among rural & BIPOC settings</li>
+              <li>Supported by 12 studies | moderate–high quality</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ TRAINING ══════════ -->
+<div id="page-training" class="page">
+  <div class="page-hero">
+    <div class="container">
+      <p class="section-label">Training Resources</p>
+      <h1>Learn to do this work <em>well</em></h1>
+      <p>Patient partnership is a skill — for researchers and community members alike. Access curated resources through the Partnership Academy and beyond.</p>
+    </div>
+  </div>
+  <div class="page-body" style="background:#fff;">
+    <div class="container">
+      <div class="training-layout">
+        <div class="training-left">
+          <h2>Why training matters</h2>
+          <div class="why-box">
+            <h4>What is community-based participatory research?</h4>
+            <p>Community-based participatory research (CBPR) involves community members as genuine partners in every phase of the research process — from identifying the question to disseminating results. Done well, it produces more relevant findings and more equitable outcomes. Training helps everyone understand their role and rights.</p>
+          </div>
+          <p style="color:var(--text-mid);font-size:15px;line-height:1.7;margin-bottom:28px;">Whether you're a researcher learning how to meaningfully engage communities, or a community member who wants to know what to expect as a partner, the Partnership Academy has resources for you.</p>
+          <a href="https://partnership-academy.org" target="_blank" class="btn-academy">
+            Visit Partnership Academy
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+        <div class="resource-cards">
+          <div class="resource-card"><div class="resource-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div><div><h4>[Resource: e.g. Introduction to Patient Partnership]</h4><p>[Short description of what this resource covers and who it is for.]</p></div></div>
+          <div class="resource-card"><div class="resource-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg></div><div><h4>[Resource: e.g. CBPR Principles Video Series]</h4><p>[Short description of what this resource covers and who it is for.]</p></div></div>
+          <div class="resource-card"><div class="resource-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><div><h4>[Resource: e.g. Community Member Role Guide]</h4><p>[Short description of what this resource covers and who it is for.]</p></div></div>
+          <div class="resource-card"><div class="resource-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 12h6M9 15h4"/></svg></div><div><h4>[Resource: e.g. Researcher Toolkit for Equitable Engagement]</h4><p>[Short description of what this resource covers and who it is for.]</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ ACCELERATOR ══════════ -->
+<div id="page-accelerator" class="page">
+  <div class="page-hero">
+    <div class="container">
+      <p class="section-label">Innovation Accelerator</p>
+      <h1>From patient insight<br>to <em>working prototype</em></h1>
+      <p>A structured program that brings together patients, researchers, and industry partners to rapidly develop and test healthcare innovations grounded in lived experience.</p>
+    </div>
+  </div>
+  <div class="page-body" style="background:var(--off-white);">
+    <div class="container">
+      <div class="accel-layout">
+        <div class="accel-left">
+          <h2>How the accelerator works</h2>
+          <p>Selected teams receive mentorship, resources, and structured time to move from problem to prototype — with industry partners and potential stipend support along the way.</p>
+          <div class="timeline">
+            <div class="timeline-step"><div class="t-dot"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div><div class="t-content"><h4>Pitch</h4><p>Submit your idea through the Patient Pitch Program. Selected ideas advance to review.</p></div></div>
+            <div class="timeline-step"><div class="t-dot"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div><div class="t-content"><h4>Review</h4><p>Our team evaluates pitches for feasibility, impact, and alignment with community needs.</p></div></div>
+            <div class="timeline-step"><div class="t-dot"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><div class="t-content"><h4>Cohort</h4><p>Selected teams join a cohort with access to mentors, design resources, and industry connections.</p></div></div>
+            <div class="timeline-step"><div class="t-dot"><svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><div class="t-content"><h4>Demo</h4><p>Teams present prototypes to stakeholders, funders, and the broader Patient Innovation Lab community.</p></div></div>
+          </div>
+          <div class="partners-row">
+            <!-- <div class="partner-badge">Geisel School of Medicine</div>
+            <div class="partner-badge">Thayer School of Engineering</div>
+            <div class="partner-badge">Tuck School of Business</div>
+            <div class="partner-badge">[Magnuson Center — TBD]</div>
+            <div class="partner-badge">[C4BTH — TBD]</div> -->
+          </div>
+        </div>
+        <div class="coming-soon-box">
+          <div class="cs-label">First cohort</div>
+          <h3>Applications opening soon</h3>
+          <p>We're finalizing partnerships with the Magnuson Center and other collaborators. Sign up to be notified when applications open for our inaugural cohort.</p>
+          <div class="interest-form">
+            <input type="text" placeholder="Your name"/>
+            <input type="email" placeholder="Your email"/>
+            <select><option value="">I am a... (optional)</option><option>Patient / caregiver</option><option>Researcher</option><option>Clinician</option><option>Industry partner</option><option>Student</option></select>
+            <button class="btn-notify">Notify me when applications open</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ QPCOR ══════════ -->
+<div id="page-qpcor" class="page">
+  <div class="page-hero">
+    <div class="container">
+      <p class="section-label">QPCOR Measure</p>
+      <h1>Is the partnership <em>actually working?</em></h1>
+      <p>QPCOR is our validated measure of patient and community engagement quality — helping us track whether the Patient Innovation Lab is improving outcomes, not just checking boxes.</p>
+    </div>
+  </div>
+  <div class="page-body" style="background:#fff;">
+    <div class="container">
+      <div class="qpcor-layout">
+        <div class="qpcor-left">
+          <h2>What QPCOR measures</h2>
+          <p>QPCOR quantifies the quality of patient and community involvement in research. It helps us understand whether people are being genuinely engaged — with real decision-making power — or just consulted at the margins.</p>
+          <p>We use it to track whether the Patient Innovation Lab is working as an organization: are more people being served? Are partnerships getting more equitable? Are health outcomes improving at the project level?</p>
+          <a href="https://qpcor.org" target="_blank" class="qpcor-link">Visit QPCOR.org <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          <div class="qpcor-note"><strong>A note on IRB:</strong> QPCOR data collection at the organizational level is exempt from IRB oversight because it measures program workflow, not individual health data. We are reviewing this with our IRB team to confirm the appropriate pathway.</div>
+          <div class="faq-list" style="margin-top:24px;">
+            <div class="faq-item"><div class="faq-q">Is this about my personal health data? <span>+</span></div><div class="faq-a">No. QPCOR measures the quality of the partnership process, not individual health information. It tracks organizational outcomes — who is involved, how decisions are made, and whether engagement leads to improved results.</div></div>
+            <div class="faq-item"><div class="faq-q">Who fills out the QPCOR? <span>+</span></div><div class="faq-a">Both researchers and community partners complete the measure, which allows us to identify gaps between how researchers perceive engagement and how community members experience it.</div></div>
+            <div class="faq-item"><div class="faq-q">How is this different from a satisfaction survey? <span>+</span></div><div class="faq-a">QPCOR is a validated instrument grounded in the engagement literature. It measures specific dimensions of partnership quality — power sharing, communication, co-learning — not just whether people felt good about the experience.</div></div>
+          </div>
+        </div>
+        <div>
+          <div class="outcomes-grid">
+            <div class="outcome-card"><div class="big-num">[X]</div><div class="num-label">[Outcome metric — e.g. projects evaluated with QPCOR]</div></div>
+            <div class="outcome-card"><div class="big-num">[X]</div><div class="num-label">[Outcome metric — e.g. dimensions of engagement measured]</div></div>
+            <div class="outcome-card"><div class="big-num">[X]</div><div class="num-label">[Outcome metric — e.g. validated peer-reviewed instrument]</div></div>
+            <div class="outcome-card"><div class="big-num">[X]</div><div class="num-label">[Outcome metric — e.g. partner populations included]</div></div>
+          </div>
+          <div style="background:var(--navy);border-radius:14px;padding:32px;margin-top:0;">
+            <p style="font-family:'Playfair Display',serif;font-size:20px;color:#fff;font-weight:600;line-height:1.5;margin-bottom:14px;">"[Pull quote from Karen or from the literature about why measuring engagement quality matters.]"</p>
+            <p style="font-size:13px;color:rgba(255,255,255,0.45);">[Attribution — Name, Role, Institution]</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(function(p){ p.classList.remove('active'); });
+  document.getElementById('page-' + id).classList.add('active');
+  document.querySelectorAll('.nav-links a').forEach(function(a){ a.classList.remove('active'); });
+  var link = document.querySelector('.nav-links a[data-page="' + id + '"]');
+  if(link) link.classList.add('active');
+  window.scrollTo(0,0);
+}
+
+// Filter buttons
+document.querySelectorAll('.filter-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    this.closest('.filter-bar').querySelectorAll('.filter-btn').forEach(function(b){ b.classList.remove('active'); });
+    this.classList.add('active');
+  });
+});
+
+// FAQ
+document.querySelectorAll('.faq-q').forEach(function(q){
+  q.addEventListener('click', function(){
+    var a = this.nextElementSibling;
+    var sp = this.querySelector('span');
+    if(a.style.display === 'block'){ a.style.display='none'; sp.textContent='+'; }
+    else { a.style.display='block'; sp.textContent='−'; }
+  });
+});
+</script>
+</body>
+</html>
